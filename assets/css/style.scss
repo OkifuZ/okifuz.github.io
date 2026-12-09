@@ -3,6 +3,14 @@
 
 @import "jekyll-theme-minimal";
 
+.research-intro {
+  margin-bottom: 0.25rem;
+}
+
+.research-intro + ul {
+  padding-inline-start: 1.25rem;
+}
+
 .site-note {
   margin-top: 1.5rem;
   padding-top: 0.75rem;

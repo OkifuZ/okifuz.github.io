@@ -1,12 +1,17 @@
 ---
 title: Siyan Zhu | Game Engine Dev & Physics Simulation
-description: Game Engine Developer at Tencent, real-time physics simulation and Computer Graphics.
+description: Game Engine Developer focused on real-time physics simulation and computer graphics.
 last_modified_at: 2026-03-29
 ---
 
 I am Siyan Zhu (朱思延). I received my M.S. (2025) and B.S. (2022) in Computer Science from the [VR lab](https://vrlab.buaa.edu.cn/) at Beihang University, advised by Prof. [Junjun Pan](https://shi.buaa.edu.cn/junjun_pan).
 
-My research focuses on physics-based animation for computer graphics on compute-limited devices, particularly elasticity (cloth simulation), fast collision handling, and neural-network-accelerated simulation.
+My (research) interests lie in physics-based animation for computer graphics on compute-limited devices, particularly in these areas.
+{: .research-intro }
+
+- elasticity (cloth simulation)
+- fast contact handling
+- neural-network-accelerated simulation
 
 <!-- I got my master's degree in CS at [VR lab](https://vrlab.buaa.edu.cn/), Beihang University, in 2025. Advised by Prof. [Junjun Pan](https://shi.buaa.edu.cn/junjun_pan). I obtained my Bachelor's degree in CS from Beihang University in 2022.
 
@@ -16,43 +21,35 @@ My research interests lie in Computer Graphics, Physics Based Animation.  I‘m 
 
 Email: siyanh [dot] zhu [at] gmail [dot] com
 
-<p class="site-note">This is a personal website, not a résumé or position-seeking profile.</p>
+<!-- <p class="site-note">This is a personal website, not a résumé or position-seeking profile.</p> -->
 
 ## Publication
 
 DIQ-MPM: Dual Interface Quadrature MPM for Simulating Large Deformation and Fluid-Solid Coupling.  
-Kangrui Zhang, Ruihong Cen, **Siyan Zhu**, Ruoyan Chen, Bo Ren.  
-*IEEE Transactions on Visualization and Computer Graphics*, 2026.
+Kangrui Zhang, Ruihong Cen, **Siyan Zhu**, Ruoyan Chen, Bo Ren · *IEEE TVCG*, 2026.
 
 Enhanced material point method with affine projection stabilizer for efficient hyperelastic simulations.  
-Cheng Fang, **Siyan Zhu** (co-first author), [Junjun Pan](https://shi.buaa.edu.cn/junjun_pan).  
-*The Visual Computer*, 2025. (CGI 2025 Second Best Paper Award). [DOI](https://doi.org/10.1007/s00371-025-03953-2)
+Cheng Fang, **Siyan Zhu** (co-first author), [Junjun Pan](https://shi.buaa.edu.cn/junjun_pan) · *TVC*, 2025. (CGI 2025 Second Best Paper Award). [DOI](https://doi.org/10.1007/s00371-025-03953-2)
 
 Efficient frictional contacts for soft body dynamics via ADMM.  
-**Siyan Zhu**, Cheng Fang, Peng Yu, [Xiao Zhai](https://zhai-xiao.github.io/), Aimin Hao, [Junjun Pan](https://shi.buaa.edu.cn/junjun_pan).  
-*The Visual Computer*, 2024. [DOI](https://doi.org/10.1007/s00371-024-03438-8), [Video](https://www.youtube.com/watch?v=rUBcgffdxtQ)
+**Siyan Zhu**, Cheng Fang, Peng Yu, [Xiao Zhai](https://zhai-xiao.github.io/), Aimin Hao, [Junjun Pan](https://shi.buaa.edu.cn/junjun_pan) · *TVC*, 2024. [DOI](https://doi.org/10.1007/s00371-024-03438-8), [Video](https://www.youtube.com/watch?v=rUBcgffdxtQ)
 
 
 ## Experience
 
-**Tencent – Morefun Studios**, Shenzhen, Aug. 2025 – Present  
-*Game Engine Developer*
+**miHoYo**, Shanghai, Present · Jun. – Aug. 2023<br>
+*Engine Dev*
 
-**Weta FX**, Wellington, New Zealand, Apr. 2025 – Jul. 2025  
+**Tencent – Morefun Studios**, Shenzhen, 2025 – 2026 · May – Aug. 2024<br>
+*Game Engine Dev*
+
+**Weta FX**, Wellington, Apr. 2025 – Jul. 2025<br>
 *Simulation Researcher Intern*  
 Topics: Improvements to the elastic solver in [Loki](https://dl.acm.org/doi/abs/10.1145/3528223.3530058).
 
 **NetEase Games**, Shanghai, Sep. 2024 – Nov. 2024  
-*Game Engine Development Intern*  
+*Physics Engine Dev Intern*<br>
 Topics: Real-time physics destruction in UE5 Chaos.
-
-**Tencent Games**, Shenzhen, May 2024 – Aug. 2024  
-*Game Engine Development Intern*  
-Topics: Performance analysis, optimization, and effects improvement of dynamic bones/cloth in Unity.
-
-**miHoYo**, Shanghai, Jun. 2023 – Aug. 2023  
-*Cloth Simulation Researcher Intern*  
-Topics: Acceleration of high-res cloth simulation using MOR and neural networks.
 
 <!-- (Expected) Tencent Games, Morefun Studio. 
 Game Engine Dev. 08.2025
